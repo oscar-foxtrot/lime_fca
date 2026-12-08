@@ -16,11 +16,11 @@ order lets us inspect more general and more specific explanations.
 
 ## Task Description
 
-You need to choose a binary classification task, train a black-box model, and
+The goal was to choose a binary classification task, train a black-box model, and
 build local explanations for several of its predictions using Formal Concept
 Analysis or pattern structures.
 
-Minimum pipeline:
+The pipeline:
 
 1. Train a black-box classifier `f`.
 2. Choose a test instance `x` to explain.
@@ -31,17 +31,9 @@ Minimum pipeline:
 7. Select concepts that can serve as local classifiers.
 8. Compare the explanation with LIME, SHAP, or a local decision tree.
 
-Main research question:
+## Notes
 
-```text
-Can the local linear surrogate in LIME be replaced by a local concept lattice
-while preserving fidelity to the black-box model and obtaining a more structured
-explanation?
-```
-
-## Learning Goals
-
-After completing the project, you should be able to:
+This LIME-style explainer enables the user to:
 
 1. Explain the difference between black-box model quality and local explanation
    quality.
