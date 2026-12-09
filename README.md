@@ -1,6 +1,6 @@
 # PS-LIME: Local Black-Box Explanations with Pattern Structures
 
-A big research-oriented homework for the **Ordered Sets for Data Analysis**
+A big research-oriented homework for the **Ordered Sets in Data Analysis**
 course at Moscow's HSE University.
 
 This project is inspired by LIME: explain a complex model locally, around one
@@ -99,37 +99,8 @@ The report must describe not only the accuracy of the black-box model, but also
 the quality of explanations: local fidelity, compactness, stability, and the
 interpretability of local concepts.
 
-## Recommended Repository Structure
 
-```text
-├── data/
-│   ├── raw/
-│   └── processed/
-├── notebooks/
-│   ├── 01_eda_and_blackbox.ipynb
-│   ├── 02_local_contexts.ipynb
-│   └── 03_ps_lime_explanations.ipynb
-├── src/
-│   ├── data.py
-│   ├── blackbox.py
-│   ├── perturbation.py
-│   ├── local_context.py
-│   ├── pattern_structure.py
-│   ├── lattice.py
-│   ├── concept_scoring.py
-│   ├── explanations.py
-│   └── evaluation.py
-├── outputs/
-│   ├── local_lattices/
-│   └── explanations/
-├── reports/
-│   ├── report.pdf
-│   └── presentation.pdf
-├── requirements.txt
-└── README.md
-```
-
-## Recommended References
+## References
 
 - B. Ganter, R. Wille. *Formal Concept Analysis: Mathematical Foundations*.
 - B. Ganter, S. O. Kuznetsov. *Pattern Structures and Their Projections*.
