@@ -14,7 +14,7 @@ weights. The main explanation object is a local concept lattice, or a meaningful
 fragment of it. Its concepts can be used as local classifiers, while the lattice
 order lets us inspect more general and more specific explanations.
 
-## Repository structure
+## Repository Structure
 
 ```text
 .
@@ -26,8 +26,6 @@ order lets us inspect more general and more specific explanations.
 ├── README.md               # README
 └── requirements.txt        # Python dependencies
 ```
-
-## Usage
 
 The main notebook is `notebooks/pipeline.ipynb`.<br>
 It demonstrates the PS-LIME workflow, in steps.
