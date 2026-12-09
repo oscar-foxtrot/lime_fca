@@ -1,0 +1,13 @@
+{
+    "age":51,
+    "job":"self-employed",
+    "marital":"married",
+    "education":"tertiary",
+    "default":"no",
+    "balance":146,
+    "housing":"no",
+    "loan":"no",
+    "pdays":-1,
+    "previous":0,
+    "poutcome":"unknown"
+}
