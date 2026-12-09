@@ -14,6 +14,28 @@ weights. The main explanation object is a local concept lattice, or a meaningful
 fragment of it. Its concepts can be used as local classifiers, while the lattice
 order lets us inspect more general and more specific explanations.
 
+## Repository structure
+
+```text
+.
+├── data/                   # Raw and preprocessed datasets
+├── notebooks/              # <--- Main entry point: full pipeline, plots, and experiments
+├── outputs/                # The files produced by the notebooks, including the experiment results
+├── reports/                # A short presentation and the final report
+├── src/                    # Code implementing the algorithms and helper functions
+├── README.md               # README
+└── requirements.txt        # Python dependencies
+```
+
+## Usage
+
+The main notebook is `notebooks/pipeline.ipynb`.<br>
+It demonstrates the PS-LIME workflow, in steps.
+
+The initial version of the project was developed by a team of two.<br>
+In addition to the main notebook, the `notebooks/` folder contains a series of 13 notebooks (numbered 00_ through 12_) documenting the project's development process as carried out by one of the team members.<br>
+These notebooks are intended to serve both as a record of the project's development and experiments and as an educational walkthrough of PS-LIME.
+
 ## Task Description
 
 The goal was to choose a binary classification task, train a black-box model, and
@@ -83,22 +105,17 @@ This LIME-style explainer enables the user to:
 ☑️ Test the approach on several datasets or several black-box models.<br>
 ☑️ Propose your own local-context construction strategy.
 
-## Repository structure
+### Repository structure
 
 This repository contains:
 
 ☑️ Working code for experiment reproduction<br>
-🚧 one main notebook demonstrating the full pipeline<br>
+☑️ one main notebook demonstrating the full pipeline<br>
 🚧 a PDF report<br>
-🚧 a short presentation<br>
-🚧 saved examples of local explanations<br>
-🚧 `requirements.txt` or `pyproject.toml`<br>
-🚧 `README.md` or `README_EN.md` with reproduction instructions<br>
-
-The report must describe not only the accuracy of the black-box model, but also
-the quality of explanations: local fidelity, compactness, stability, and the
-interpretability of local concepts.
-
+☑️ a short presentation<br>
+☑️ saved examples of local explanations<br>
+☑️ `requirements.txt` or `pyproject.toml`<br>
+☑️ `README.md` or `README_EN.md` with reproduction instructions<br>
 
 ## References
 
