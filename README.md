@@ -19,7 +19,7 @@ order lets us inspect more general and more specific explanations.
 ```text
 .
 ├── data/                   # Raw and preprocessed datasets
-├── notebooks/              # <--- Main entry point: full pipeline, plots, and experiments
+├── notebooks/              # <--- Main entry point: full pipeline and experiments
 ├── outputs/                # The files produced by the notebooks, including the experiment results
 ├── reports/                # A short presentation and the final report
 ├── src/                    # Code implementing the algorithms and helper functions
