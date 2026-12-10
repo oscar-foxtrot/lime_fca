@@ -31,8 +31,8 @@ The main notebook is `notebooks/pipeline.ipynb`.<br>
 It demonstrates the PS-LIME workflow, in steps.
 
 The initial version of the project was developed by a team of two.<br>
-In addition to the main notebook, the `notebooks/` folder contains a series of 13 notebooks (numbered 00_ through 12_) documenting the project's development process as carried out by one of the team members.<br>
-These notebooks are intended to serve both as a record of the project's development and experiments and as an educational walkthrough of PS-LIME.
+In addition to the main notebook, the `notebooks/` folder contains a series of 13 notebooks (numbered 00_ through 12_) documenting the project's development process as carried out by one of the team members. These notebooks are intended to serve both as a record of the project's development and experiments and as an educational walkthrough of PS-LIME.<br>
+Additionally, the folder contains the notebook numbereded 13_ that serves as a brief summary of the substantial work done by the other team member.
 
 ## Task Description
 
@@ -78,7 +78,7 @@ This LIME-style explainer enables the user to:
 ☑️ Build a local concept lattice or a restricted lattice diagram.<br>
 ☑️ Select local concepts/classifiers.<br>
 ☑️ Compute local fidelity of the explanation to the black-box model.<br>
-🚧 Prepare a PDF report and a short presentation.<br>
+☑️ Prepare a PDF report and a short presentation.<br>
 
 ### Good solution
 
@@ -109,7 +109,7 @@ This repository contains:
 
 ☑️ Working code for experiment reproduction<br>
 ☑️ one main notebook demonstrating the full pipeline<br>
-🚧 a PDF report<br>
+☑️ a PDF report<br>
 ☑️ a short presentation<br>
 ☑️ saved examples of local explanations<br>
 ☑️ `requirements.txt` or `pyproject.toml`<br>
@@ -124,7 +124,9 @@ This repository contains:
   Data*.
 - M. T. Ribeiro, S. Singh, C. Guestrin. *"Why Should I Trust You?": Explaining
   the Predictions of Any Classifier*.
-
+- E. Dudyrev. *Paspailleur*. June 2025.
+  [Project website](https://smartfca.github.io/paspailleur).
+  
 ## Student implementation / internship example
 
 An independent implementation and experimental study of the proposed
