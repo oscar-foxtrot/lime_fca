@@ -297,7 +297,7 @@ def proximity_weights(X_perturbations, numerical_columns, categorical_columns, k
     return weights
 
 
-def compute_concept_metrics(X_perturbations, concepts, explained_label, num_cols, cat_cols):
+def compute_concept_metrics(X_perturbations, concepts, explained_label, num_cols, cat_cols, kernel_width=0.5):
 
     supports = []
     coverages = []
@@ -345,7 +345,7 @@ def compute_concept_metrics(X_perturbations, concepts, explained_label, num_cols
 
 
         # IMPORTANT: Here it is again assumed that the last row of X_perturbations is the explained point.
-        weights = proximity_weights(X_perturbations, num_cols, cat_cols, kernel_width=0.5)
+        weights = proximity_weights(X_perturbations, num_cols, cat_cols, kernel_width=kernel_width)
         concept_weights = weights[concept_df.index.to_numpy(dtype=int)]
         same_class_mask = concept_df["y_bb"] == explained_label
 
