@@ -1,6 +1,6 @@
 # PS-LIME: Local Black-Box Explanations with Pattern Structures
 
-A big research-oriented homework for the **Ordered Sets in Data Analysis**
+A large research-oriented course project (homework assignment) for the **Ordered Sets in Data Analysis**
 course at Moscow's HSE University.
 
 This project is inspired by LIME: explain a complex model locally, around one
@@ -31,8 +31,8 @@ The main notebook is `notebooks/pipeline.ipynb`.<br>
 It demonstrates the PS-LIME workflow, in steps.
 
 The initial version of the project was developed by a team of two.<br>
-In addition to the main notebook, the `notebooks/` folder contains a series of 13 notebooks (numbered 00_ through 12_) documenting the project's development process as carried out by one of the team members. These notebooks are intended to serve both as a record of the project's development and experiments and as an educational walkthrough of PS-LIME.<br>
-Additionally, the folder contains the notebook numbereded 13_ that serves as a brief summary of the substantial work done by the other team member.
+In addition to the main notebook, the `notebooks/` folder contains a series of notebooks numbered `00_` through `12_`, documenting the project's development process as carried out by one of the team members. These notebooks are intended to serve both as a record of the project's development and experiments and as an educational walkthrough of PS-LIME.<br>
+Additionally, the folder contains the notebook numbered `13_` that serves as a brief summary of the substantial work done by the other team member.
 
 ## Task Description
 
